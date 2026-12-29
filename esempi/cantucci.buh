@@ -1,0 +1,11 @@
+o via
+    conta rimasti da 4 a 1
+        bada se rimasti == 1
+            boia de "Guai a chi mi tocca questo cantuccio!"
+        senno
+            di "Ci restano ", rimasti, " cantucci."
+        basta
+    basta
+
+    maremma impestata "O chi ha finito il vinsanto?"
+e bona

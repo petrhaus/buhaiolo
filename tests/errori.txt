@@ -1,0 +1,118 @@
+--- o via
+di’ 3
+
+--- e bona
+o via
+
+--- 2:4:
+o via
+dì "ciao
+e bona
+
+--- 2:8:
+o via
+dì "è" $
+e bona
+
+--- basta
+o via
+    bada se vero
+e bona
+
+--- già
+o via
+    piglia x = 1
+    piglia x = 2
+e bona
+
+--- Prima dichiaralo
+o via
+    bada se vero
+        piglia x = 1
+    basta
+    dì x
+e bona
+
+--- logico
+o via
+    finché 42
+    basta
+e bona
+
+--- tipo intero
+o via
+    piglia x = 1
+    x = "no"
+e bona
+
+--- contatore
+o via
+    conta i da 1 a 3
+        i = 4
+    basta
+e bona
+
+--- ogni ramo
+aggeggio prova(n: intero) -> testo
+    bada se n > 0
+        ridai "sì"
+    basta
+basta
+
+o via
+e bona
+
+--- argomenti
+aggeggio prova() -> intero
+    ridai 1
+basta
+
+o via
+    dì prova(3)
+e bona
+
+--- tipo testo
+aggeggio prova(x: testo) -> testo
+    ridai x
+basta
+
+o via
+    dì prova(vero)
+e bona
+
+--- tipo testo
+aggeggio prova() -> testo
+    ridai 0
+basta
+
+o via
+e bona
+
+--- solo dentro
+o via
+    ridai 1
+e bona
+
+--- 64 bit
+o via
+    dì 9223372036854775808
+e bona
+
+--- non esiste
+o via
+    di’ mistero(1)
+e bona
+
+--- un ci si arriva
+aggeggio esempio() -> intero
+    ridai 1
+    ridai 2
+basta
+
+o via
+e bona
+
+--- tipo testo
+o via
+    maremma impestata! 42
+e bona

@@ -1,0 +1,18 @@
+o via
+    piglia massimo = 9223372036854775807
+    piglia minimo = -9223372036854775808
+
+    conta i da massimo - 1 a massimo
+        di i
+    basta
+
+    conta i da minimo + 1 a minimo
+        di i
+    basta
+
+    conta i da 0 a 0
+        di minimo % -1
+    basta
+
+    di -7 / 3, " ", -7 % 3
+e bona

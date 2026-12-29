@@ -1,0 +1,8 @@
+/build/
+/buhaiolo
+/esempi/*
+!/esempi/*.buh
+.DS_Store
+/buhaiolo.exe
+/dist/
+/cmake-build*/

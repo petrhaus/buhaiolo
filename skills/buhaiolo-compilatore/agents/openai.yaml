@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compilatore Buhaiolo"
+  short_description: "Modifica e verifica il compilatore nativo di Buhaiolo"
+  default_prompt: "Usa $buhaiolo-compilatore per verificare come conta gestisce i limiti degli interi a 64 bit."

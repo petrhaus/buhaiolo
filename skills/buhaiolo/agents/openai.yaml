@@ -1,0 +1,4 @@
+interface:
+  display_name: "Buhaiolo"
+  short_description: "Scrivi, compila e correggi programmi in toscano"
+  default_prompt: "Usa $buhaiolo per scrivere e provare un programma che divide i cantucci fra gli amici e conta quelli avanzati."

@@ -1,0 +1,55 @@
+aggeggio pari(n: intero) -> logico
+    bada se n == 0
+        ridai vero
+    basta
+    ridai dispari(n - 1)
+basta
+
+aggeggio dispari(n: intero) -> logico
+    ridai n != 0 e pari(n - 1)
+basta
+
+aggeggio eco(parola: testo, n: intero) -> testo
+    piglia risposta = ""
+
+    conta i da 1 a n
+        piglia frammento = parola
+        risposta = risposta + frammento
+        bada se i == n
+            ridai risposta
+        basta
+    basta
+    ridai "fine"
+basta
+
+o via
+    piglia anni = 7
+    di pari(anni), " ", dispari(anni), " ", pari(42)
+    di (3 + 4) * 2 - 12 / 3, " ", 20 / 3 % 4, " ", 9 - 3 - 1
+    di un vero o falso e vero, " ", un (falso o falso) e vero
+    di (falso e 1 / 0 == 0) o (vero o 1 % 0 == 1)
+    di vero o senti("non leggere") == ""
+
+    piglia saluto = "Che bellino"
+    piglia iniziale = saluto
+    saluto = saluto
+    saluto = saluto + "!"
+
+    bada se iniziale != saluto
+        piglia saluto = "Oh"
+        di eco(saluto, 3)
+    senno
+        di "errore"
+    basta
+
+    di saluto, " ", iniziale == "Che " + "bellino"
+    di testo(vero) + testo(-42) + testo(falso), " ", intero("+0020")
+    di "\"#\"\n\\fine" # un commento
+
+    piglia x = 1
+    finche x <= 2
+        piglia tmp = "giro " + testo(x)
+        di tmp
+        x = x + 1
+    basta
+e bona

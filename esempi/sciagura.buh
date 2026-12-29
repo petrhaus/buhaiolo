@@ -1,0 +1,12 @@
+aggeggio spartisci(cantucci: intero, amici: intero) -> intero
+    bada se amici <= 0
+        maremma impestata! "O con chi li spartisco i cantucci?"
+    basta
+
+    ridai cantucci / amici
+basta
+
+o via
+    piglia quanti = intero(senti("Quanti amici ci sono a tavola? "))
+    boia de "A testa ci toccano ", spartisci(12, quanti)
+e bona

@@ -1,0 +1,13 @@
+aggeggio fattoriale(n: intero) -> intero
+    bada se n <= 1
+        ridai 1
+    senno
+        ridai n * fattoriale(n - 1)
+    basta
+basta
+
+o via
+    conta n da 0 a 10
+        di n, "! = ", fattoriale(n)
+    basta
+e bona

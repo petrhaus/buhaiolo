@@ -1,0 +1,23 @@
+aggeggio conto(panini: intero) -> testo
+    bada se panini == 1
+        ridai "Si fa 5 euro."
+    senno
+        ridai "Si fa " + testo(panini * 5) + " euro."
+    basta
+basta
+
+o via
+    piglia nome = senti("O come tu ti chiami? ")
+    di "Oh ", nome, ", oggi si mangia il lampredotto!"
+
+    piglia quanti = intero(senti("Quanti panini ti preparo? "))
+    finche quanti < 0
+        quanti = intero(senti("O su, dammi un numero da zero in su! "))
+    basta
+
+    bada se quanti == 0
+        di "Allora alla prossima!"
+    senno
+        di conto(quanti), " La salsa verde ce la metto io."
+    basta
+e bona

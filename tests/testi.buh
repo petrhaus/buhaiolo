@@ -1,0 +1,20 @@
+aggeggio condisci(s: testo) -> testo
+    s = s + "!"
+    ridai s
+basta
+
+o via
+    piglia vino = "rosso"
+    piglia copia = vino
+    vino = "bianco"
+    boia de copia, " ", vino, " ", condisci(copia)
+
+    conta i da 1 a 10000
+        piglia vecchio = copia
+        copia = condisci(copia)
+        copia = vecchio
+        copia = copia
+    basta
+
+    di copia
+e bona

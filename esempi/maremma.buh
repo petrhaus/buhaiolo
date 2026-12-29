@@ -1,0 +1,12 @@
+aggeggio condisci(panino: testo) -> testo
+    ridai panino + " e salsa verde"
+basta
+
+o via
+    piglia ordine = "lampredotto"
+    boia de "Oggi si mangia ", ordine
+
+    ordine = condisci(ordine)
+    maremma impestata "Gnamo, si mangia!"
+    boia de "Ecco il tuo ", ordine, "!"
+e bona
